@@ -1,0 +1,23 @@
+{
+  "name": "etidhi-tracker",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "server": "node server/index.cjs",
+    "start": "node server/index.cjs"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "latest",
+    "cors": "latest",
+    "express": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "sqlite3": "latest",
+    "vite": "latest"
+  },
+  "devDependencies": {}
+}
